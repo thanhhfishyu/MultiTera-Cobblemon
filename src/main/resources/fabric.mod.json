@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "multitera",
+  "version": "${version}",
+  "name": "MultiTera",
+  "description": "Lets every Pokémon on your team Terastallize in the same battle instead of just one. Works server-side only; install on the client too to Terastallize two Pokémon in the same turn of a double battle.",
+  "authors": ["FishyuMC"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/multitera/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["io.github.fishyumc.multitera.MultiTera"],
+    "client": ["io.github.fishyumc.multitera.client.MultiTeraClient"]
+  },
+  "mixins": ["multitera.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*",
+    "cobblemon": ">=1.7.0"
+  },
+  "suggests": {
+    "mega_showdown": "*"
+  }
+}
